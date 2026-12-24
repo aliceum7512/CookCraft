@@ -1,0 +1,72 @@
+[
+    {
+        "username": "person1",
+        "ingredients": [
+            {
+                "ingredient": "potato",
+                "quantity": 4
+            },
+            {
+                "ingredient": "chicken",
+                "quantity": 1
+            },
+            {
+                "ingredient": "pasta",
+                "quantity": 1
+            },
+            {
+                "ingredient": "garlic",
+                "quantity": 1
+            },
+            {
+                "ingredient": "butter",
+                "quantity": 1
+            },
+            {
+                "ingredient": "rice",
+                "quantity": 1
+            }
+        ],
+        "recipies": [
+            {
+                "name": "Spaghetti",
+                "ingredients": "",
+                "description": "A classic Italian pasta",
+                "link": "",
+                "imageLink": "",
+                "liked": false
+            }
+        ],
+        "preferences": [
+            "Chicken",
+            "Soup"
+        ]
+    },
+    {
+        "username": "Test",
+        "ingredients": [
+            {
+                "ingredient": "chicken",
+                "quantity": 1
+            },
+            {
+                "ingredient": "pasta",
+                "quantity": 1
+            },
+            {
+                "ingredient": "garlic",
+                "quantity": 1
+            },
+            {
+                "ingredient": "butter",
+                "quantity": 1
+            },
+            {
+                "ingredient": "rice",
+                "quantity": 1
+            }
+        ],
+        "recipies": [],
+        "preferences": []
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Spaghetti Bolognese",
+        "description": "A classic Italian pasta dish with a rich meat sauce."
+    },
+    {
+        "name": "Vegetarian Stir Fry",
+        "description": "A quick and healthy dish with tofu, vegetables, and soy sauce."
+    },
+    {
+        "name": "Spicy Tacos",
+        "description": "Mexican tacos with a spicy beef filling and fresh toppings."
+    }
+]

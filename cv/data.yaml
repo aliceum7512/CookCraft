@@ -1,0 +1,5 @@
+train: ./datasets/images/train
+val: ./datasets/images/val
+
+nc: 22  # Number of classes
+names: ['apples', 'broccoli', 'butter', 'chicken', 'corn', 'cornstarch', 'eggs', 'flour', 'garlic', 'ice_cream', 'ketchup', 'mayo', 'milk', 'oil', 'onion', 'pasta', 'rice', 'salmon', 'sourdough', 'spinach', 'sugar', 'tomatoes', 'beef', 'bananas', 'tomato sauce']

@@ -1,0 +1,67 @@
+[
+    {
+        "name":"Broccoli Casserole Bites",
+        "description":"Broccoli Casserole Bites are bite-sized pieces of a classic comfort food, featuring a creamy broccoli cheddar filling baked in a crispy shell. The rich combination of sharp cheddar cheese, tender broccoli florets, and a buttery cracker topping creates a savory and satisfying treat. Perfect as an appetizer, snack, or side dish, these bite-sized delights offer the comforting flavors of broccoli casserole in a convenient and portable form.",
+        "predicted_rating":3.6967113276
+    },
+    {
+        "name":"Caramelized Garlic and Shallot Pasta",
+        "description":"Caramelized Garlic and Shallot Pasta is a simple yet flavorful dish made with just a few ingredients. Garlic and shallots are caramelized in olive oil until golden brown, then cooked with pasta and tossed with grated Parmesan cheese. The result is a dish that is rich, flavorful, and easy to make.",
+        "predicted_rating":3.6796589525
+    },
+    {
+        "name":"Caramelized Garlic and Shallot Pasta",
+        "description":"Caramelized Garlic and Shallot Pasta is a delectable dish featuring tender pasta tossed in a creamy sauce made from caramelized garlic and shallots. The dish exudes an aromatic blend of sweet and savory flavors, with the garlic and shallots providing a rich depth of flavor that complements the buttery smooth sauce. The pasta is cooked to al dente perfection, ensuring a delightful combination of soft and slightly chewy textures with every bite.",
+        "predicted_rating":3.6796589525
+    },
+    {
+        "name":"Chicken With Tomatoes And Garlic",
+        "description":"Chicken With Tomatoes And Garlic is a Mediterranean dish that is made by browning chicken in olive oil, then adding garlic and tomatoes and cooking until the chicken is cooked through and the sauce has thickened. The dish is often served over rice or pasta.",
+        "predicted_rating":3.6626065773
+    },
+    {
+        "name":"Country-Style Chicken",
+        "description":"Country Style Chicken is a dish with bone-in chicken pieces that are coated and fried giving them a crispy exterior. It is baked in a gravy similar to how stew chicken is prepared. It can be served by itself, but is typically served with a mashed potato dish.",
+        "predicted_rating":3.6455542022
+    },
+    {
+        "name":"Creamy garlic pasta",
+        "description":"Creamy garlic pasta is a flavorful and indulgent dish featuring tender pasta cooked to al dente perfection and smothered in a velvety smooth sauce made with garlic, heavy cream, butter, and Parmesan cheese. It offers a rich and creamy flavor profile that is balanced by the aromatic garlic, making it a comforting and satisfying meal.",
+        "predicted_rating":3.628501827
+    },
+    {
+        "name":"Egg Roll Lettuce Wraps",
+        "description":"Egg Roll Lettuce Wraps are a light and healthy alternative to traditional egg rolls. The filling is made with ground pork, cabbage, carrots, and celery, and is then wrapped in lettuce leaves. The wraps are served with a dipping sauce, such as soy sauce or duck sauce.",
+        "predicted_rating":3.6114494519
+    },
+    {
+        "name":"Lemon chicken pasta",
+        "description":"Lemon chicken pasta is a delicious and easy-to-make dish that combines the tangy flavor of lemon with the tender texture of chicken and pasta. The dish is typically made with cooked chicken, pasta, lemon juice, olive oil, garlic, and herbs, and is often garnished with fresh parsley or Parmesan cheese. Lemon chicken pasta is a versatile dish that can be served as an appetizer, main course, or side dish, and is perfect for a light and healthy meal.",
+        "predicted_rating":3.5943970767
+    },
+    {
+        "name":"Lemon chicken pasta",
+        "description":"Lemon chicken pasta is a delectable dish that combines the tangy zest of lemon with the juicy tenderness of chicken and the comforting texture of pasta. The vibrant lemon sauce, infused with garlic and herbs, adds a burst of freshness to the dish, while the tender chicken and pasta provide a savory and satisfying base. This delightful creation is a harmonious blend of flavors and textures that is sure to tantalize the taste buds.",
+        "predicted_rating":3.5943970767
+    },
+    {
+        "name":"Lowcountry Stew Chicken",
+        "description":"Lowcountry Stew Chicken is a dish that originated in the Lowcountry region of South Carolina. It is a hearty stew made with chicken, vegetables, and a flavorful broth. The stew is often seasoned with traditional Lowcountry spices, such as salt, pepper, garlic, and onion.",
+        "predicted_rating":3.5773447016
+    },
+    {
+        "name":"Rice Pilaf With Lemony Brown-Butter Mushrooms",
+        "description":"Rice Pilaf With Lemony Brown-Butter Mushrooms is a flavorful dish that combines fluffy rice pilaf with saut\u00e9ed mushrooms in a rich and savory brown butter sauce infused with lemon zest for a tantalizing citrusy kick. This dish is perfect as a side or main course and offers a delightful balance of textures and flavors. The aromatic saut\u00e9ed mushrooms add a meaty depth to the fluffy rice pilaf, while the brown butter provides a nutty richness and the lemon zest adds a refreshing brightness.",
+        "predicted_rating":3.5602923264
+    },
+    {
+        "name":"Rice with Chicken and Eggs",
+        "description":"Rice with Chicken and Eggs is a classic Chinese comfort food that combines the flavors of tender chicken, fluffy rice, and savory eggs in a flavorful sauce. The dish is typically quick and easy to prepare, making it a favorite for busy weeknights or casual gatherings. The combination of protein from the chicken and eggs, along with the carbohydrates from the rice, provides a well-balanced and satisfying meal.",
+        "predicted_rating":3.5432399513
+    },
+    {
+        "name":"Scarlet Fever (aka caramelized carrot rooster sauce)",
+        "description":"Scarlet Fever is a tangy, savory sauce made by caramelizing carrots with butter, garlic, and spices, then blending them with chicken broth and tomato paste. Its \u9bae\u7d05\u8272 hue and piquant flavor make it a unique and versatile condiment that can enhance a variety of dishes, from roasted chicken to grilled fish.",
+        "predicted_rating":3.5261875761
+    }
+]
